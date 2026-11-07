@@ -497,7 +497,7 @@
 	<Vehicles.VehicleTurretDef Name="guy762_VehicleTurret_Rihkxyrk_Main" ParentName="guy762_StarfighterTurretBASE">
 		<defName>guy762_VehicleTurret_Rihkxyrk_Main</defName>
 		<label>Rihkxyrk main gun</label>
-		<description>The main gun of a Rihkxyrk heavy sssault fighter.</description>
+		<description>The main gun of a Rihkxyrk heavy assault fighter.</description>
 		
 		<turretType>Rotatable</turretType>
 		<!-- <shotSound>kotorsound_ebonhawk</shotSound> -->
